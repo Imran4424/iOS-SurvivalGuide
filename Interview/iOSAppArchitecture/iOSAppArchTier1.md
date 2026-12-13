@@ -50,8 +50,18 @@ Tier 1 is the base of the pyramid: the 41 architecture questions asked in almost
 **Key points**
 
 - It covers the decisions that are expensive to change later: UI pattern, navigation, dependency management, data flow, module boundaries, persistence, networking.
-- Describe an app's architecture in one sentence: "SwiftUI with `@Observable` view models; a router per tab; view models depend on repository protocols; repositories wrap an API client and SwiftData; everything is wired in an `AppContainer` at launch."
+- Say it in one plain sentence first. For example: "We use MVVM: views show the screen, view models hold each screen's logic, and repositories fetch and save the data."
 - Litmus test: adding a field to a screen should touch 2–4 files; swapping the analytics vendor should touch 1.
+
+**Want more detail? Add one piece at a time**
+
+| Add this | What it tells the interviewer |
+| --- | --- |
+| SwiftUI with `@Observable` view models | Which UI framework and pattern you use (Q19) |
+| A router per tab | Who decides which screen comes next (Q34) |
+| View models depend on repository protocols | Screens don't know where data comes from, so they're easy to test (Q11) |
+| Repositories wrap an API client and SwiftData | Data comes from the server and a local database (Q35) |
+| Everything is wired in an `AppContainer` at launch | Every object gets what it needs in one place (Q28) |
 
 <details>
 <summary>Follow-up: "Is there a best architecture?"</summary>

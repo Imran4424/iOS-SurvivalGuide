@@ -197,8 +197,8 @@ Delegate (`UITableViewDelegate`), Observer (`NotificationCenter`, KVO, Combine, 
 
 | Principle | In one line | iOS example |
 | --- | --- | --- |
-| **S**ingle Responsibility | One reason to change | Date formatting lives in a formatter, not the view controller |
-| **O**pen/Closed | Extend without editing | Add a new `PaymentProcessor` type without touching checkout |
+| **S**ingle Responsibility | One reason to change - A software component should one and only one responsibility | Date formatting lives in a formatter, not the view controller |
+| **O**pen/Closed | Software component should be closed for modification, but open for extension | Add a new `PaymentProcessor` type without touching checkout |
 | **L**iskov Substitution | Every conformer keeps the protocol's promise | A read-only store must not conform to a writable protocol |
 | **I**nterface Segregation | Small protocols beat one fat one | `Authenticating` separate from `ProfileProviding` |
 | **D**ependency Inversion | Depend on abstractions | View model takes `OrdersLoading`, not `URLSession` |
